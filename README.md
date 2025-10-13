@@ -7,14 +7,22 @@ A Flutter-based application for simulating a swarm of robots navigating a grid t
 ### Input Screen
 Configure the grid size, robot count, static/dynamic obstacles, targets, and robots.
 
-<img src="assets/github_preview/Input_Screen01.png" alt="Input Screen 1" width="300">
-<img src="assets/github_preview/Input_Screen02.png" alt="Input Screen 2" width="300">
+<table>
+  <tr>
+    <td><img src="assets/github_preview/Input_Screen01.png" alt="Input Screen 1" width="300"></td>
+    <td><img src="assets/github_preview/Input_Screen02.png" alt="Input Screen 2" width="300"></td>
+  </tr>
+</table>
 
 ### Simulation Screen
 Visualize robot movements, static obstacles (red squares), dynamic obstacles (orange squares), and targets (green circles).
 
-<img src="assets/github_preview/simulation_screen01.png" alt="Simulation Screen 1" width="300">
-<img src="assets/github_preview/simulation_screen02.png" alt="Simulation Screen 2" width="300">
+<table>
+  <tr>
+    <td><img src="assets/github_preview/simulation_screen01.png" alt="Simulation Screen 1" width="300"></td>
+    <td><img src="assets/github_preview/simulation_screen02.png" alt="Simulation Screen 2" width="300"></td>
+  </tr>
+</table>
 
 ### Dashboard Screen
 View simulation metrics with charts for successes, failures, collisions, and path lengths.
